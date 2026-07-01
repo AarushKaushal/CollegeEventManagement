@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Create Club{% endblock %}
+
+{% block content %}
+<div style="max-width:600px; margin:0 auto;">
+    <div class="glass-card-static animate-fadeInUp" style="padding:2.5rem;">
+        <div style="text-align:center; margin-bottom:2rem;">
+            <span style="font-size:2.5rem; display:block; margin-bottom:0.5rem;">🏫</span>
+            <h2 style="font-size:1.75rem; font-weight:800; color:var(--text-primary);">Create New Club</h2>
+            <p class="text-secondary text-sm mt-1">Start a community & earn 50 XP + Club Leader badge 👑</p>
+        </div>
+
+        <form action="" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="name" class="form-label">Club Name</label>
+                <input type="text" id="name" name="name" required class="form-input" placeholder="Enter club name">
+            </div>
+            <div class="form-group">
+                <label for="category" class="form-label">Category</label>
+                <select id="category" name="category" class="form-select">
+                    <option value="General">General</option>
+                    <option value="Technology">Technology</option>
+                    <option value="Sports">Sports</option>
+                    <option value="Arts">Arts & Culture</option>
+                    <option value="Music">Music</option>
+                    <option value="Science">Science</option>
+                    <option value="Business">Business</option>
+                    <option value="Social">Social Impact</option>
+                    <option value="Gaming">Gaming</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="logo" class="form-label">Club Logo</label>
+                <input type="file" id="logo" name="logo" accept="image/*" class="form-input">
+            </div>
+            <div class="form-group">
+                <label for="description" class="form-label">Description</label>
+                <textarea id="description" name="description" rows="4" required class="form-input"
+                    placeholder="What is your club about?" style="resize:vertical;"></textarea>
+            </div>
+
+            <div
+                style="background:rgba(245,158,11,0.08); border:1px solid rgba(245,158,11,0.15); border-radius:var(--radius-md); padding:0.75rem 1rem; margin-bottom:1.5rem; display:flex; gap:0.75rem; align-items:center;">
+                <span style="font-size:1.25rem;">🏆</span>
+                <div>
+                    <div style="font-size:0.8rem; font-weight:600; color:var(--accent-amber);">Rewards</div>
+                    <div style="font-size:0.75rem; color:var(--text-muted);">+50 XP & "Club Leader" badge for creating a
+                        club</div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-full btn-lg">Create Club 🚀</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
